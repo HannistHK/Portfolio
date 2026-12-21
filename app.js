@@ -88,7 +88,9 @@
     var formEl = document.getElementById('contact-form');
 
     if (nameEl) {
-      nameEl.textContent = profile.name;
+      var nameTextEl = document.getElementById('profile-name-text');
+      if (nameTextEl) nameTextEl.textContent = profile.name;
+      else nameEl.textContent = profile.name;
       nameEl.setAttribute('data-text', profile.name);
     }
     if (bioEl) bioEl.textContent = profile.bio;
@@ -1167,15 +1169,38 @@
   }
 
   /* ------------------------------------------------------------------------
-     Boot Preloader
+     Compulsory Boot Preloader (runs on all platforms & repeat loads)
      ------------------------------------------------------------------------ */
+
+  var DEFAULT_PRELOADER_LINES = [
+    { tag: 'TIME', t: '[    0.000000]', text: 'Linux version 6.9.12-arch1-1 (linux@archlinux) (gcc 14.1.1)' },
+    { tag: 'TIME', t: '[    0.000412]', text: 'Command line: BOOT_IMAGE=/vmlinuz-linux root=UUID=8f9a2c-arch1 rw quiet' },
+    { tag: 'TIME', t: '[    0.012840]', text: "x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'" },
+    { tag: 'TIME', t: '[    0.084120]', text: 'Memory: 32768MB available' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Initializing cgroups.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Created slice System Slice.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Mounted /boot/efi.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Reached target Local File Systems.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Load/Save Random Seed.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Apply Kernel Variables.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Network Time Synchronization.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Reached target System Initialization.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started D-Bus System Message Bus.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Network Manager.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Reached target Network is Online.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started User Login Management.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Started Arch Linux Keyring Sync.' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Reached target Graphical Interface.' },
+    { tag: 'INFO', t: '[ INFO ]', text: 'Starting portfolio graphical session for shahzeb...' },
+    { tag: 'OK',   t: '[  OK  ]', text: 'Environment ready. Launching UI.' }
+  ];
 
   function runPreloader(lines, onComplete) {
     var overlay = document.getElementById('biometric-preloader');
     var termText = document.getElementById('preloader-text');
-    var skipBtn = document.getElementById('preloader-skip');
+    var bootLines = (Array.isArray(lines) && lines.length) ? lines : DEFAULT_PRELOADER_LINES;
 
-    if (!overlay || !termText || REDUCED_MOTION || !Array.isArray(lines) || !lines.length) {
+    if (!overlay || !termText) {
       if (overlay) overlay.remove();
       onComplete();
       return;
@@ -1188,28 +1213,21 @@
       if (done) return;
       done = true;
       clearTimeout(timer);
-      document.removeEventListener('keydown', onEsc);
       overlay.classList.add('fade-out');
       setTimeout(function () {
         overlay.remove();
         document.body.style.overflow = '';
         onComplete();
-      }, 420);
-    }
-
-    function onEsc(e) {
-      if (e.key === 'Escape') finish();
+      }, 450);
     }
 
     document.body.style.overflow = 'hidden';
-    document.addEventListener('keydown', onEsc);
-    if (skipBtn) skipBtn.addEventListener('click', finish);
 
     var idx = 0;
     function printNext() {
       if (done) return;
-      if (idx < lines.length) {
-        var item = lines[idx++];
+      if (idx < bootLines.length) {
+        var item = bootLines[idx++];
         var lineEl = document.createElement('div');
         var tagSpan = document.createElement('span');
         tagSpan.className = item.tag === 'OK' ? 'boot-ok' : (item.tag === 'INFO' ? 'boot-info' : 'boot-time');
@@ -1270,7 +1288,20 @@
       localStorage.removeItem('sf-rice');
     } catch (e) {}
 
+    var preloaderStarted = false;
+    function launchPreloader(lines) {
+      if (preloaderStarted) return;
+      preloaderStarted = true;
+      runPreloader(lines, triggerProfileEntrance);
+    }
+
+    // Use data.json preloaderLines when available quickly, but never skip or stall on slow networks.
+    var fallbackTimer = setTimeout(function () {
+      launchPreloader(DEFAULT_PRELOADER_LINES);
+    }, 350);
+
     loadPortfolioData().then(function (data) {
+      clearTimeout(fallbackTimer);
       APP_DATA = data;
       if (data) {
         hydrateProfile(data.profile);
@@ -1278,18 +1309,7 @@
         renderLinks(data.links);
         renderInterestChips(data.interests);
       }
-
-      var played = false;
-      try { played = sessionStorage.getItem('preloaderPlayed') === 'true'; } catch (e) {}
-
-      if (played || REDUCED_MOTION || !data || !data.preloaderLines) {
-        var preloader = document.getElementById('biometric-preloader');
-        if (preloader) preloader.remove();
-        triggerProfileEntrance();
-      } else {
-        try { sessionStorage.setItem('preloaderPlayed', 'true'); } catch (e) {}
-        runPreloader(data.preloaderLines, triggerProfileEntrance);
-      }
+      launchPreloader(data && data.preloaderLines);
     });
   }
 

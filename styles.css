@@ -610,24 +610,46 @@ html.retro-mode .crt-overlay {
   align-items: center;
   justify-content: center;
   padding: 6px 14px;
+  max-width: 100%;
+}
+
+.profile-identity::before {
+  content: '';
+  position: absolute;
+  inset: -6px 0;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(var(--accent-1-rgb), 0.22), transparent 68%);
+  pointer-events: none;
+  z-index: 0;
 }
 
 .profile-name {
   position: relative;
+  z-index: 2;
   display: inline-block;
-  font-size: clamp(1.85rem, 6.2vw, 2.5rem);
+  font-size: clamp(1.5rem, 6.8vw, 2.5rem);
   font-weight: 800;
   letter-spacing: -0.028em;
   line-height: 1.12;
+  white-space: nowrap;
+  color: var(--ctp-text);
+  isolation: isolate;
+  animation: cyber-flicker 5.5s infinite;
+}
+
+.profile-name-text {
+  position: relative;
+  z-index: 1;
+  display: block;
   background: linear-gradient(120deg, var(--ctp-text) 0%, var(--ctp-mauve) 48%, var(--ctp-pink) 78%, var(--ctp-sky) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  filter: drop-shadow(0 0 18px rgba(var(--accent-1-rgb), 0.28));
-  animation: cyber-flicker 5.5s infinite;
+  color: transparent;
+  text-shadow: none;
 }
 
-/* Chromatic Split Layer A (Pink / Red) */
+/* Chromatic Split Layer A (Pink / Red) & B (Sky / Sapphire) */
 .glitch-effect::before,
 .glitch-effect::after {
   content: attr(data-text);
@@ -636,27 +658,32 @@ html.retro-mode .crt-overlay {
   left: 0;
   width: 100%;
   height: 100%;
+  z-index: 2;
+  white-space: nowrap;
   background: none;
   -webkit-background-clip: border-box;
   background-clip: border-box;
   pointer-events: none;
-  mix-blend-mode: screen;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: transform, clip-path, opacity;
 }
 
 .glitch-effect::before {
-  color: var(--ctp-red);
-  -webkit-text-fill-color: rgba(243, 139, 168, 0.88);
-  text-shadow: -2.5px 0 rgba(245, 194, 231, 0.85), 0 0 14px rgba(243, 139, 168, 0.55);
-  clip-path: inset(18% 0 64% 0);
+  color: rgba(243, 139, 168, 0.92);
+  -webkit-text-fill-color: rgba(243, 139, 168, 0.92);
+  text-shadow: -2px 0 rgba(245, 194, 231, 0.85);
+  -webkit-clip-path: inset(18% -10px 64% -10px);
+  clip-path: inset(18% -10px 64% -10px);
   animation: cyber-slice-a 2.9s infinite steps(1, end);
 }
 
-/* Chromatic Split Layer B (Sky / Sapphire) */
 .glitch-effect::after {
-  color: var(--ctp-sky);
-  -webkit-text-fill-color: rgba(137, 220, 235, 0.88);
-  text-shadow: 2.5px 0 rgba(116, 199, 236, 0.88), 0 0 14px rgba(137, 220, 235, 0.55);
-  clip-path: inset(62% 0 14% 0);
+  color: rgba(137, 220, 235, 0.92);
+  -webkit-text-fill-color: rgba(137, 220, 235, 0.92);
+  text-shadow: 2px 0 rgba(116, 199, 236, 0.88);
+  -webkit-clip-path: inset(62% -10px 14% -10px);
+  clip-path: inset(62% -10px 14% -10px);
   animation: cyber-slice-b 3.7s infinite steps(1, end);
 }
 
@@ -672,6 +699,7 @@ html.retro-mode .crt-overlay {
 .cyber-glitch-lines {
   position: absolute;
   inset: 0;
+  z-index: 3;
   pointer-events: none;
   overflow: hidden;
   border-radius: 6px;
@@ -683,6 +711,8 @@ html.retro-mode .crt-overlay {
   right: -10%;
   display: block;
   opacity: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
   will-change: transform, opacity;
 }
 
@@ -711,31 +741,31 @@ html.retro-mode .crt-overlay {
 }
 
 @keyframes cyber-slice-a {
-  0%   { clip-path: inset(16% 0 66% 0); transform: translate3d(-2px, 0, 0); opacity: 0.78; }
-  8%   { clip-path: inset(44% 0 38% 0); transform: translate3d(-5px, -1px, 0) skewX(-3deg); opacity: 0.92; }
-  12%  { clip-path: inset(8% 0 78% 0);  transform: translate3d(3px, 0, 0); opacity: 0.75; }
-  16%  { clip-path: inset(32% 0 56% 0); transform: translate3d(-1.5px, 0, 0); opacity: 0.58; }
-  38%  { clip-path: inset(72% 0 12% 0); transform: translate3d(-4px, 1px, 0); opacity: 0.9; }
-  42%  { clip-path: inset(20% 0 62% 0); transform: translate3d(4px, 0, 0) skewX(2deg); opacity: 0.86; }
-  46%  { clip-path: inset(50% 0 42% 0); transform: translate3d(-1.5px, 0, 0); opacity: 0.52; }
-  74%  { clip-path: inset(12% 0 70% 0); transform: translate3d(-6px, 0, 0); opacity: 0.95; }
-  78%  { clip-path: inset(60% 0 22% 0); transform: translate3d(2px, 0, 0); opacity: 0.82; }
-  82%  { clip-path: inset(24% 0 60% 0); transform: translate3d(-2px, 0, 0); opacity: 0.65; }
-  100% { clip-path: inset(16% 0 66% 0); transform: translate3d(-2px, 0, 0); opacity: 0.78; }
+  0%   { -webkit-clip-path: inset(16% -10px 66% -10px); clip-path: inset(16% -10px 66% -10px); transform: translate3d(-2px, 0, 0); opacity: 0.78; }
+  8%   { -webkit-clip-path: inset(44% -10px 38% -10px); clip-path: inset(44% -10px 38% -10px); transform: translate3d(-5px, -1px, 0) skewX(-3deg); opacity: 0.92; }
+  12%  { -webkit-clip-path: inset(8% -10px 78% -10px);  clip-path: inset(8% -10px 78% -10px);  transform: translate3d(3px, 0, 0); opacity: 0.75; }
+  16%  { -webkit-clip-path: inset(32% -10px 56% -10px); clip-path: inset(32% -10px 56% -10px); transform: translate3d(-1.5px, 0, 0); opacity: 0.58; }
+  38%  { -webkit-clip-path: inset(72% -10px 12% -10px); clip-path: inset(72% -10px 12% -10px); transform: translate3d(-4px, 1px, 0); opacity: 0.9; }
+  42%  { -webkit-clip-path: inset(20% -10px 62% -10px); clip-path: inset(20% -10px 62% -10px); transform: translate3d(4px, 0, 0) skewX(2deg); opacity: 0.86; }
+  46%  { -webkit-clip-path: inset(50% -10px 42% -10px); clip-path: inset(50% -10px 42% -10px); transform: translate3d(-1.5px, 0, 0); opacity: 0.52; }
+  74%  { -webkit-clip-path: inset(12% -10px 70% -10px); clip-path: inset(12% -10px 70% -10px); transform: translate3d(-6px, 0, 0); opacity: 0.95; }
+  78%  { -webkit-clip-path: inset(60% -10px 22% -10px); clip-path: inset(60% -10px 22% -10px); transform: translate3d(2px, 0, 0); opacity: 0.82; }
+  82%  { -webkit-clip-path: inset(24% -10px 60% -10px); clip-path: inset(24% -10px 60% -10px); transform: translate3d(-2px, 0, 0); opacity: 0.65; }
+  100% { -webkit-clip-path: inset(16% -10px 66% -10px); clip-path: inset(16% -10px 66% -10px); transform: translate3d(-2px, 0, 0); opacity: 0.78; }
 }
 
 @keyframes cyber-slice-b {
-  0%   { clip-path: inset(60% 0 18% 0); transform: translate3d(2px, 0, 0); opacity: 0.78; }
-  11%  { clip-path: inset(18% 0 68% 0); transform: translate3d(5px, 1px, 0) skewX(2deg); opacity: 0.92; }
-  15%  { clip-path: inset(74% 0 6% 0);  transform: translate3d(-3px, 0, 0); opacity: 0.78; }
-  20%  { clip-path: inset(48% 0 40% 0); transform: translate3d(1.5px, 0, 0); opacity: 0.56; }
-  49%  { clip-path: inset(28% 0 54% 0); transform: translate3d(6px, -1px, 0) skewX(-3deg); opacity: 0.94; }
-  53%  { clip-path: inset(66% 0 16% 0); transform: translate3d(-4px, 0, 0); opacity: 0.82; }
-  57%  { clip-path: inset(82% 0 8% 0);  transform: translate3d(2px, 0, 0); opacity: 0.58; }
-  83%  { clip-path: inset(38% 0 44% 0); transform: translate3d(4px, 0, 0); opacity: 0.88; }
-  88%  { clip-path: inset(10% 0 76% 0); transform: translate3d(-3px, 1px, 0); opacity: 0.8; }
-  93%  { clip-path: inset(56% 0 26% 0); transform: translate3d(2px, 0, 0); opacity: 0.65; }
-  100% { clip-path: inset(60% 0 18% 0); transform: translate3d(2px, 0, 0); opacity: 0.78; }
+  0%   { -webkit-clip-path: inset(60% -10px 18% -10px); clip-path: inset(60% -10px 18% -10px); transform: translate3d(2px, 0, 0); opacity: 0.78; }
+  11%  { -webkit-clip-path: inset(18% -10px 68% -10px); clip-path: inset(18% -10px 68% -10px); transform: translate3d(5px, 1px, 0) skewX(2deg); opacity: 0.92; }
+  15%  { -webkit-clip-path: inset(74% -10px 6% -10px);  clip-path: inset(74% -10px 6% -10px);  transform: translate3d(-3px, 0, 0); opacity: 0.78; }
+  20%  { -webkit-clip-path: inset(48% -10px 40% -10px); clip-path: inset(48% -10px 40% -10px); transform: translate3d(1.5px, 0, 0); opacity: 0.56; }
+  49%  { -webkit-clip-path: inset(28% -10px 54% -10px); clip-path: inset(28% -10px 54% -10px); transform: translate3d(6px, -1px, 0) skewX(-3deg); opacity: 0.94; }
+  53%  { -webkit-clip-path: inset(66% -10px 16% -10px); clip-path: inset(66% -10px 16% -10px); transform: translate3d(-4px, 0, 0); opacity: 0.82; }
+  57%  { -webkit-clip-path: inset(82% -10px 8% -10px);  clip-path: inset(82% -10px 8% -10px);  transform: translate3d(2px, 0, 0); opacity: 0.58; }
+  83%  { -webkit-clip-path: inset(38% -10px 44% -10px); clip-path: inset(38% -10px 44% -10px); transform: translate3d(4px, 0, 0); opacity: 0.88; }
+  88%  { -webkit-clip-path: inset(10% -10px 76% -10px); clip-path: inset(10% -10px 76% -10px); transform: translate3d(-3px, 1px, 0); opacity: 0.8; }
+  93%  { -webkit-clip-path: inset(56% -10px 26% -10px); clip-path: inset(56% -10px 26% -10px); transform: translate3d(2px, 0, 0); opacity: 0.65; }
+  100% { -webkit-clip-path: inset(60% -10px 18% -10px); clip-path: inset(60% -10px 18% -10px); transform: translate3d(2px, 0, 0); opacity: 0.78; }
 }
 
 @keyframes cyber-line-sweep-1 {
@@ -1896,7 +1926,7 @@ textarea.form-input {
 .term-restore-pill[hidden] { display: none; }
 
 /* ==========================================================================
-   Boot Preloader
+   Compulsory Boot Preloader
    ========================================================================== */
 
 .biometric-preloader {
@@ -1908,33 +1938,21 @@ textarea.form-input {
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
-  padding: 1.5rem;
+  padding: max(1.25rem, env(safe-area-inset-top, 0px)) max(1.25rem, env(safe-area-inset-right, 0px)) max(1.25rem, env(safe-area-inset-bottom, 0px)) max(1.25rem, env(safe-area-inset-left, 0px));
   font-family: var(--font-mono);
   color: var(--ctp-text);
   overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   transition: opacity 0.45s ease, visibility 0.45s ease;
 }
 .biometric-preloader.fade-out { opacity: 0; visibility: hidden; pointer-events: none; }
 .preloader-content { width: 100%; max-width: 960px; }
-.terminal-text { font-size: 0.80rem; color: var(--ctp-subtext0); line-height: 1.65; white-space: pre-wrap; word-break: break-word; }
+.terminal-text { font-size: clamp(0.68rem, 2.4vw, 0.80rem); color: var(--ctp-subtext0); line-height: 1.65; white-space: pre-wrap; word-break: break-word; }
 .boot-time { color: var(--ctp-overlay0); }
 .boot-ok   { color: var(--ctp-green); font-weight: 500; }
 .boot-info { color: var(--ctp-sky); font-weight: 500; }
-
-.preloader-skip {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  padding: 8px 14px;
-  border-radius: var(--r-full);
-  border: 1px solid rgba(205, 214, 244, 0.16);
-  background: rgba(49, 50, 68, 0.55);
-  color: var(--ctp-text);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  cursor: pointer;
-}
-.preloader-skip:hover { background: rgba(69, 71, 90, 0.72); }
 
 /* ==========================================================================
    Entrance & Scroll-Reveal Animations
@@ -1977,6 +1995,7 @@ textarea.form-input {
     gap: 24px;
   }
   .profile-card { padding: 20px 20px 24px; }
+  .profile-identity { padding: 6px 10px; }
   .secret-hint { margin-bottom: -12px; }
 
   .mac-terminal-overlay { padding: 10px; }
@@ -2010,6 +2029,7 @@ textarea.form-input {
 }
 
 @media (max-width: 400px) {
+  .profile-name { font-size: clamp(1.3rem, 6.6vw, 1.55rem); }
   .tech-blobs { gap: 8px; }
   .tech-blob  { width: 36px; height: 36px; }
   .tech-blob-icon { width: 17px; height: 17px; }
@@ -2017,24 +2037,18 @@ textarea.form-input {
 
 /* ==========================================================================
    Reduced Motion
+   (Boot preloader & signature cyberpunk name glitch remain active so
+    devices reporting reduced motion via OS animation-scale/battery-saver
+    still render them.)
    ========================================================================== */
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .blob,
   .avatar-halo,
-  .profile-name,
-  .glitch-effect::before,
-  .glitch-effect::after,
-  .cyber-line,
   .confetti-piece,
   .toast.show .toast-progress {
     animation: none !important;
-  }
-  .glitch-effect::before,
-  .glitch-effect::after,
-  .cyber-glitch-lines {
-    display: none !important;
   }
   .anim-ready,
   .anim-avatar,
@@ -2053,5 +2067,4 @@ textarea.form-input {
     transform: none !important;
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease !important;
   }
-  .biometric-preloader { display: none !important; }
 }

@@ -1,0 +1,262 @@
+{
+  "profile": {
+    "name": "Shahzeb Faisal",
+    "initials": "S",
+    "bio": "GCSE maybe. Linux maybe. Books maybe.",
+    "location": "Lahore, PK",
+    "timezone": "Asia/Karachi",
+    "domain": "https://shahzebfaisal.com",
+    "email": "shahzeb@shahzebfaisal.com",
+    "formEndpoint": "https://formspree.io/f/xdaqvvda",
+    "avatar": {
+      "avif": "avatar.avif",
+      "webp": "avatar.webp",
+      "jpg": "avatar.jpg",
+      "alt": "Shahzeb Faisal's profile picture"
+    }
+  },
+  "academic": [
+    {
+      "id": "lgs-26",
+      "badge": "LGS '26",
+      "stage": "O-Levels",
+      "school": "Lahore Grammar School",
+      "year": "2024 – 2026",
+      "status": "completed",
+      "statusLabel": "Completed",
+      "tone": "green",
+      "srText": "Completed O-Levels at Lahore Grammar School in 2026",
+      "icon": "check"
+    },
+    {
+      "id": "isl-28",
+      "badge": "ISL '28",
+      "stage": "A-Levels",
+      "school": "International School of Lahore",
+      "year": "2026 – 2028",
+      "status": "current",
+      "statusLabel": "Pursuing",
+      "tone": "mauve",
+      "srText": "Currently pursuing A-Levels at International School of Lahore, class of 2028",
+      "icon": "book"
+    }
+  ],
+  "links": [
+    {
+      "id": "link-github",
+      "label": "GitHub",
+      "sublabel": "@HannistHK",
+      "description": "Code, dotfiles & experiments",
+      "href": "https://github.com/HannistHK",
+      "target": "_blank",
+      "featured": true,
+      "ariaLabel": "GitHub profile — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 129,
+      "glowG": 140,
+      "glowB": 248,
+      "iconSvg": "<path d=\"M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12\"/>"
+    },
+    {
+      "id": "link-linkedin",
+      "label": "LinkedIn",
+      "sublabel": "Shahzeb Faisal",
+      "description": "Education & network",
+      "href": "https://www.linkedin.com/in/shahzeb-faisal-b011b13b9",
+      "target": "_blank",
+      "featured": true,
+      "ariaLabel": "LinkedIn profile — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 14,
+      "glowG": 165,
+      "glowB": 233,
+      "iconSvg": "<path d=\"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z\"/>"
+    },
+    {
+      "id": "link-instagram",
+      "label": "Instagram",
+      "sublabel": "@shahzebfaysal",
+      "href": "https://instagram.com/shahzebfaysal",
+      "target": "_blank",
+      "featured": false,
+      "ariaLabel": "Instagram profile (@shahzebfaysal) — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 225,
+      "glowG": 48,
+      "glowB": 108,
+      "iconSvg": "<path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z\"/>"
+    },
+    {
+      "id": "link-x",
+      "label": "X / Twitter",
+      "sublabel": "@HannistHk",
+      "href": "https://x.com/HannistHk",
+      "target": "_blank",
+      "featured": false,
+      "ariaLabel": "X (formerly Twitter) profile (@HannistHk) — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 148,
+      "glowG": 163,
+      "glowB": 184,
+      "iconSvg": "<path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z\"/>"
+    },
+    {
+      "id": "link-snapchat",
+      "label": "Snapchat",
+      "sublabel": "@shahzebfaysal",
+      "href": "https://www.snapchat.com/add/shahzeb69420?share_id=8G37QGAC-ws&locale=en-US",
+      "target": "_blank",
+      "featured": false,
+      "ariaLabel": "Snapchat profile — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 250,
+      "glowG": 204,
+      "glowB": 21,
+      "iconSvg": "<path d=\"M11.968 1.488C10.518 1.488 9.04 1.7 8.16 2.6c-.632.651-.832 1.411-.832 2.14 0 .341-.01.69-.02 1.04-.032 1.451-.08 3.593-.8 4.603a11.238 11.238 0 0 1-.95.952c-.682.59-1.572 1.352-1.572 2.623 0 1.581 1.451 2.453 2.502 2.923l.11.05c-.14.281-.33.721-.36 1.132-.05.591.13 1.192.511 1.692.671.882 1.882 1.092 2.583 1.152.09.01.18.01.27.01.611 0 1.252-.16 2.002-.551 1.201-.631 2.373-.631 3.574 0 .75.391 1.391.551 2.002.551.09 0 .18 0 .27-.01.701-.06 1.912-.27 2.583-1.152.381-.5.561-1.101.511-1.692-.03-.411-.22-.851-.36-1.132l.11-.05c1.05-.47 2.502-1.342 2.502-2.923 0-1.271-.89-2.032-1.572-2.623a11.238 11.238 0 0 1-.95-.952c-.72-1.01-.768-3.152-.8-4.603-.01-.35-.02-.7-.02-1.04 0-.729-.2-1.489-.832-2.14-.88-.9-2.358-1.112-3.808-1.112z\"/>"
+    },
+    {
+      "id": "link-discord",
+      "label": "Discord",
+      "sublabel": "shahzeb.athari",
+      "copyValue": "shahzeb.athari",
+      "href": "#",
+      "target": null,
+      "featured": false,
+      "ariaLabel": "Copy Discord username: shahzeb.athari",
+      "iconStyle": "fill-only",
+      "glowR": 88,
+      "glowG": 101,
+      "glowB": 242,
+      "iconSvg": "<path d=\"M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z\"/>"
+    },
+    {
+      "id": "link-facebook",
+      "label": "Facebook",
+      "sublabel": "Shahzeb Faisal",
+      "href": "https://www.facebook.com/share/1BSPW5Gc7b/",
+      "target": "_blank",
+      "featured": false,
+      "ariaLabel": "Facebook profile — opens in new tab",
+      "iconStyle": "fill-only",
+      "glowR": 59,
+      "glowG": 130,
+      "glowB": 246,
+      "iconSvg": "<path d=\"M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z\"/>"
+    },
+    {
+      "id": "link-email",
+      "label": "Email",
+      "sublabel": "shahzebfaisal.com",
+      "copyValue": "shahzeb@shahzebfaisal.com",
+      "href": "mailto:shahzeb@shahzebfaisal.com",
+      "target": null,
+      "featured": false,
+      "ariaLabel": "Send an email to shahzeb@shahzebfaisal.com",
+      "iconStyle": "stroke-only",
+      "glowR": 6,
+      "glowG": 182,
+      "glowB": 212,
+      "iconSvg": "<rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/>"
+    }
+  ],
+  "interests": [
+    {
+      "label": "GitHub",
+      "light": "#24292f",
+      "dark": "#e6edf3",
+      "fill": true,
+      "svg": "<path d=\"M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z\"/>"
+    },
+    {
+      "label": "Linux",
+      "light": "#b45309",
+      "dark": "#facc15",
+      "fill": true,
+      "svg": "<path d=\"M12.002 2c-1.895 0-3.35 1.34-3.565 3.193-.058.497-.024 1.01.077 1.543C7.037 7.429 5.86 8.784 5.37 10.457c-.43 1.472-.345 3.01.11 4.417.382 1.182 1.093 2.196 2.052 2.924C7.009 18.777 6.47 19.98 6.55 21.05c.038.514.288.95.73 1.18.44.23.978.2 1.432-.08.97-.597 2.11-1.07 3.29-1.39 1.18.32 2.32.793 3.29 1.39.454.28.992.31 1.432.08.442-.23.692-.666.73-1.18.08-1.07-.459-2.273-.982-3.252.959-.728 1.67-1.742 2.052-2.924.455-1.407.54-2.945.11-4.417-.49-1.673-1.667-3.028-3.144-3.721.101-.533.135-1.046.077-1.543C15.352 3.34 13.897 2 12.002 2z\"/>"
+    },
+    {
+      "label": "Debian",
+      "light": "#be123c",
+      "dark": "#f43f5e",
+      "fill": true,
+      "svg": "<path d=\"M12.44 2.5a7.83 7.83 0 00-6.1 2.37 9.17 9.17 0 00-2.45 6.4 8.78 8.78 0 002.04 5.92A7.36 7.36 0 0011.62 19.5c1.47.1 2.94-.13 4.25-.67A9.45 9.45 0 0020.3 14a8.62 8.62 0 00-.73-7 6.64 6.64 0 00-4.4-3.5 5.57 5.57 0 00-4.7 1.25 4.38 4.38 0 00-1.42 3.6c.1 1.08.6 2 1.45 2.6a2.95 2.95 0 002.5.54 2.45 2.45 0 001.65-1.1c.3-.5.4-1.1.2-1.6a1.53 1.53 0 00-1.2-1 1.26 1.26 0 00-1.1.34 1.15 1.15 0 00-.28 1c0 .17.1.32.22.42a.57.57 0 00.5.15.54.54 0 00.37-.2.6.6 0 00-.06-.44.25.25 0 00-.2-.14c-.07 0-.15.03-.2.1 0 0 .15-.22.38-.2.24.03.46.2.5.5.07.45-.16.86-.53 1.1-.38.25-.86.32-1.3.18a3.17 3.17 0 01-1.85-2.2 4.14 4.14 0 011.08-3.37 5.3 5.3 0 014.28-1.58 6.42 6.42 0 014.2 2.9 8.16 8.16 0 01.96 6.1c-1 3.2-3.88 5.6-7.23 6-2.58.3-5.2-.68-6.97-2.6A9.46 9.46 0 013 8.35a8.7 8.7 0 015.65-8A10.87 10.87 0 0112.44 2.5z\"/>"
+    },
+    {
+      "label": "CachyOS",
+      "light": "#0284c7",
+      "dark": "#00d2ff",
+      "fill": true,
+      "svg": "<path d=\"M12 2a10 10 0 100 20 10 10 0 000-20zm0 3a7 7 0 016.93 6H15.8a3.99 3.99 0 00-7.6 0H5.07A7 7 0 0112 5zm-7 7c0-.34.03-.67.07-1h3.13a4 4 0 000 2H5.07c-.04-.33-.07-.66-.07-1zm7 7a7 7 0 01-6.93-6h3.06a3.99 3.99 0 007.6 0h3.13A7 7 0 0112 19z\"/>"
+    },
+    {
+      "label": "Literature",
+      "light": "#b45309",
+      "dark": "#fbbf24",
+      "fill": false,
+      "svg": "<path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/>"
+    },
+    {
+      "label": "Antigravity",
+      "light": "#7c3aed",
+      "dark": "#c084fc",
+      "fill": false,
+      "svg": "<path d=\"M12 3l9 16H3l9-16z\"/><line x1=\"12\" y1=\"9\" x2=\"12\" y2=\"13\"/><circle cx=\"12\" cy=\"17\" r=\"1\"/>"
+    },
+    {
+      "label": "OBS Studio",
+      "light": "#1d4ed8",
+      "dark": "#60a5fa",
+      "fill": true,
+      "svg": "<path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c3.87 0 7 3.13 7 7 0 1.9-.76 3.63-2 4.89L14.5 13h2.5c0-2.76-2.24-5-5-5V5.5c.33 0 .66.03 1 .07zm-7 7c0-3.87 3.13-7 7-7v2.5c-2.76 0-5 2.24-5 5h-2.5c.04-.34.07-.67.07-1zm7 7c-3.87 0-7-3.13-7-7 0-1.9.76-3.63 2-4.89L9.5 11H7c0 2.76 2.24 5 5 5v2.5c-.33 0-.66-.03-1-.07z\"/>"
+    },
+    {
+      "label": "Terminal",
+      "light": "#15803d",
+      "dark": "#4ade80",
+      "fill": false,
+      "svg": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><polyline points=\"8 10 11 13 8 16\"/><line x1=\"13\" y1=\"16\" x2=\"16\" y2=\"16\"/>"
+    },
+    {
+      "label": "Alight Motion",
+      "light": "#0e7490",
+      "dark": "#22d3ee",
+      "fill": true,
+      "svg": "<path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14.5v-9l7 4.5-7 4.5z\"/>"
+    },
+    {
+      "label": "Tor Project",
+      "light": "#6d28d9",
+      "dark": "#a78bfa",
+      "fill": true,
+      "svg": "<path d=\"M12 2a10 10 0 100 20 10 10 0 000-20zm0 2a8 8 0 017.93 7h-2.02A6 6 0 0012 6V4zm-7.93 7A8 8 0 0112 4v2a6 6 0 00-5.91 5H4.07zm0 2h2.02A6 6 0 0012 18v2a8 8 0 01-7.93-7zm9.93 7v-2a6 6 0 005.91-5h2.02a8 8 0 01-7.93 7z\"/>"
+    }
+  ],
+  "books": [
+    "Aqeedah Al-Wastiyyah By Shaykh Al Islam Ibn Taymiyyah",
+    "Kitab At Tawheed by Shaykh Muhammad ibn Abdul Wahhab",
+    "Fadhail e Sahaba Shaykh Zubair Ali Zai",
+    "At Tahaf Al Basim Sharh Mautta Imam Malik Riwayat ibn Qasim By Shaykh Zubair Ali Zai"
+  ],
+  "preloaderLines": [
+    { "tag": "TIME", "t": "[    0.000000]", "text": "Linux version 6.9.12-arch1-1 (linux@archlinux) (gcc 14.1.1)" },
+    { "tag": "TIME", "t": "[    0.000412]", "text": "Command line: BOOT_IMAGE=/vmlinuz-linux root=UUID=8f9a2c-arch1 rw quiet" },
+    { "tag": "TIME", "t": "[    0.012840]", "text": "x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'" },
+    { "tag": "TIME", "t": "[    0.084120]", "text": "Memory: 32768MB available" },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Initializing cgroups." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Created slice System Slice." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Mounted /boot/efi." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Reached target Local File Systems." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Load/Save Random Seed." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Apply Kernel Variables." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Network Time Synchronization." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Reached target System Initialization." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started D-Bus System Message Bus." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Network Manager." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Reached target Network is Online." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started User Login Management." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Started Arch Linux Keyring Sync." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Reached target Graphical Interface." },
+    { "tag": "INFO", "t": "[ INFO ]", "text": "Starting portfolio graphical session for shahzeb..." },
+    { "tag": "OK",   "t": "[  OK  ]", "text": "Environment ready. Launching UI." }
+  ]
+}

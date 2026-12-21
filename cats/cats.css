@@ -1,0 +1,345 @@
+/* ==========================================================================
+   Secret Caty Portfolio (/cats) — Hanging & Clinging Pixelated Cats
+   ========================================================================== */
+
+.pixel-cat-svg {
+  display: block;
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  overflow: visible;
+}
+
+.pixel-cat {
+  pointer-events: auto;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  filter: drop-shadow(0 4px 8px rgba(17, 17, 27, 0.5));
+  transition: filter 0.2s ease;
+  will-change: transform;
+}
+
+.pixel-cat:hover {
+  filter: drop-shadow(0 0 11px rgba(203, 166, 247, 0.6)) drop-shadow(0 4px 8px rgba(17, 17, 27, 0.55));
+}
+
+.pixel-cat:focus-visible {
+  outline: 2px dashed var(--ctp-pink);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Idle Animations */
+.cat-bob {
+  animation: cat-idle-bob 2.6s ease-in-out infinite;
+}
+.cat-breathe {
+  animation: cat-loaf-breathe 3.2s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+.cat-swing {
+  animation: cat-dangle-swing 3.4s ease-in-out infinite;
+  transform-origin: center top;
+}
+.cat-swing-slow {
+  animation: cat-dangle-swing 4.2s ease-in-out infinite reverse;
+  transform-origin: center top;
+}
+.cat-swing-side {
+  animation: cat-side-swing 3.1s ease-in-out infinite;
+  transform-origin: center top;
+}
+
+@keyframes cat-idle-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-2px); }
+}
+@keyframes cat-loaf-breathe {
+  0%, 100% { transform: scaleY(1) scaleX(1); }
+  50%      { transform: scaleY(0.95) scaleX(1.03); }
+}
+@keyframes cat-dangle-swing {
+  0%, 100% { transform: rotate(-4.5deg); }
+  50%      { transform: rotate(4.5deg); }
+}
+@keyframes cat-side-swing {
+  0%, 100% { transform: rotate(-6deg); }
+  50%      { transform: rotate(6deg); }
+}
+
+/* Happy Hop on Boop / Pet */
+.pixel-cat.is-booped .cat-inner {
+  animation: cat-happy-hop 0.46s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+@keyframes cat-happy-hop {
+  0%   { transform: translateY(0) scale(1); }
+  30%  { transform: translateY(-12px) scale(1.14, 0.92); }
+  60%  { transform: translateY(-3px) scale(0.95, 1.08); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+/* Wrapper Anchor Outside Overflow-Hidden Cards */
+.cat-anchor {
+  position: relative;
+  width: 100%;
+}
+
+.cat-perch {
+  position: absolute;
+  z-index: 12;
+  line-height: 0;
+}
+
+/* --- Avatar PFP Ring Cat (draped on top) --- */
+.cat-pfp--top {
+  top: -21px;
+  left: 50%;
+  margin-left: -21px;
+  z-index: 15;
+}
+
+/* --- Profile Card Cats --- */
+.cat-perch--profile-right {
+  top: -36px;
+  right: 24px;
+}
+.cat-hang--profile-bl {
+  bottom: -33px;
+  left: 28px;
+}
+
+/* --- Name Heading Cat --- */
+.cat-hang--name {
+  top: -20px;
+  right: 2px;
+  z-index: 14;
+}
+
+/* --- Journey Timeline Card Cats --- */
+.cat-perch--timeline {
+  top: -25px;
+  right: 26px;
+}
+.cat-hang--timeline-bl {
+  bottom: -31px;
+  right: 40px;
+}
+
+/* --- Links Section Cats --- */
+.cat-perch--links-github {
+  top: -23px;
+  left: 20px;
+}
+.cat-hang--links-linkedin {
+  bottom: -31px;
+  left: 26px;
+}
+.cat-hang--links-social-br {
+  bottom: -31px;
+  right: 22px;
+}
+.cat-perch--links-social-top {
+  top: -20px;
+  right: 34%;
+}
+
+/* --- Contact Card & Submit Button Cats --- */
+.cat-perch--contact-tl {
+  top: -23px;
+  left: 22px;
+}
+.cat-perch--contact-tr {
+  top: -36px;
+  right: 24px;
+}
+.cat-hang--contact-bl {
+  bottom: -33px;
+  left: 32px;
+}
+.cat-hang--submit {
+  bottom: -30px;
+  right: 16px;
+  z-index: 14;
+}
+
+/* --- Floating Dock Cat (paws cleanly on top rim) --- */
+.cat-perch--dock {
+  top: -32px;
+  right: 14px;
+  z-index: 14;
+}
+
+/* Sleeping Zzz pixel bubbles */
+.cat-zzz {
+  position: absolute;
+  top: -8px;
+  right: -6px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: var(--ctp-lavender);
+  pointer-events: none;
+  text-shadow: 0 0 6px rgba(180, 190, 254, 0.55);
+  animation: cat-zzz-float 2.4s ease-in-out infinite;
+}
+.cat-zzz--2 {
+  top: -14px;
+  right: -13px;
+  font-size: 0.52rem;
+  animation-delay: 0.8s;
+  color: var(--ctp-pink);
+}
+@keyframes cat-zzz-float {
+  0%   { opacity: 0; transform: translate(0, 4px) scale(0.8); }
+  35%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(6px, -16px) scale(1.1); }
+}
+
+/* Fixed Layer for Desktop Margin Cats & Cursor Follower */
+.pixel-cats-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Desktop Side-Margin Cats (Cushions + Little Hanging Shelves!) */
+.side-cat {
+  position: fixed;
+  z-index: 9989;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 0;
+  pointer-events: auto;
+}
+.side-cat-cushion {
+  width: 58px;
+  height: 10px;
+  margin-top: -3px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(203, 166, 247, 0.34), rgba(49, 50, 68, 0.72));
+  border: 1px solid rgba(205, 214, 244, 0.16);
+  box-shadow: 0 6px 14px rgba(17, 17, 27, 0.45);
+}
+.side-cat-bar {
+  width: 54px;
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(245, 194, 231, 0.48), rgba(203, 166, 247, 0.65), rgba(137, 220, 235, 0.48));
+  border: 1px solid rgba(205, 214, 244, 0.2);
+  box-shadow: 0 4px 12px rgba(17, 17, 27, 0.45);
+  margin-bottom: -4px;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 1060px) {
+  .side-cat { display: none; }
+}
+
+/* Oneko Cursor Follower Cat */
+.neko-cat {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9995;
+  pointer-events: auto;
+  line-height: 0;
+  will-change: transform;
+  filter: drop-shadow(0 4px 10px rgba(17, 17, 27, 0.55));
+}
+@media (hover: none), (pointer: coarse), (max-width: 768px) {
+  .neko-cat { display: none !important; }
+}
+
+/* Floating Pixel Heart & Speech Bubble on Pet */
+.cat-heart {
+  position: fixed;
+  pointer-events: none;
+  z-index: 100010;
+  animation: heart-rise 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes heart-rise {
+  0%   { opacity: 1; transform: translate(-50%, 0) scale(0.7); }
+  35%  { opacity: 1; transform: translate(-50%, -20px) scale(1.15); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--hx, 0px)), -52px) scale(0.85); }
+}
+
+.cat-bubble {
+  position: fixed;
+  pointer-events: none;
+  z-index: 100011;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: rgba(24, 24, 37, 0.92);
+  border: 1px solid rgba(245, 194, 231, 0.45);
+  color: var(--ctp-pink);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(17, 17, 27, 0.55);
+  animation: bubble-pop 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes bubble-pop {
+  0%   { opacity: 0; transform: translate(-50%, 4px) scale(0.75); }
+  18%  { opacity: 1; transform: translate(-50%, -8px) scale(1.04); }
+  75%  { opacity: 1; transform: translate(-50%, -18px) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -28px) scale(0.95); }
+}
+
+/* Raining Party Cats (`cats` / `meow` terminal command) */
+.party-cat {
+  position: fixed;
+  top: -64px;
+  z-index: 100009;
+  pointer-events: none;
+  animation: party-drop var(--pdur, 2.8s) cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+@keyframes party-drop {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  85%  { opacity: 1; }
+  100% { transform: translateY(calc(100vh + 100px)) rotate(var(--prot, 360deg)); opacity: 0.25; }
+}
+
+/* Extra breathing room between cards so hanging cats never crowd text */
+.secret-hint {
+  margin-bottom: 14px !important;
+}
+.page-container {
+  gap: 38px !important;
+}
+.section-block {
+  gap: 20px !important;
+}
+.profile-card {
+  padding-top: 44px !important;
+}
+.avatar-wrapper {
+  margin-top: 10px;
+}
+
+/* Mobile Tuning */
+@media (max-width: 600px) {
+  .cat-perch--profile-right { right: 16px; top: -32px; }
+  .cat-hang--profile-bl { left: 16px; }
+  .cat-perch--dock { right: 14px; top: -32px; }
+  .cat-perch--links-social-top { display: none; }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .cat-bob,
+  .cat-breathe,
+  .cat-swing,
+  .cat-swing-slow,
+  .cat-swing-side,
+  .cat-zzz,
+  .party-cat {
+    animation: none !important;
+  }
+  .neko-cat { display: none !important; }
+}

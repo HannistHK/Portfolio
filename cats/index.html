@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <title>Shahzeb Faisal — Secret Caty Portfolio</title>
+  <meta name="description" content="Shahzeb Faisal — personal portfolio and link hub. A-Levels student in Lahore exploring Linux, systems, and literature. Find me on GitHub, LinkedIn, Instagram, and more." />
+  <meta name="author" content="Shahzeb Faisal" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1e1e2e" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://shahzebfaisal.com/cats/" />
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><rect width='16' height='16' rx='3' fill='%231e1e2e'/><path d='M3 3h2v2h6V3h2v9H3V3z' fill='%23cba6f7'/><rect x='5' y='7' width='1' height='2' fill='%2311111b'/><rect x='10' y='7' width='1' height='2' fill='%2311111b'/><rect x='7' y='9' width='2' height='1' fill='%23f5c2e7'/></svg>" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:site_name" content="Shahzeb Faisal" />
+  <meta property="og:title" content="Shahzeb Faisal" />
+  <meta property="og:description" content="GCSE maybe. Linux maybe. Books maybe. Personal portfolio and link hub." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shahzebfaisal.com/cats/" />
+  <meta property="og:image" content="https://shahzebfaisal.com/og-image.png" />
+  <meta property="og:image:secure_url" content="https://shahzebfaisal.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Shahzeb Faisal portfolio preview card" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@HannistHk" />
+  <meta name="twitter:creator" content="@HannistHk" />
+  <meta name="twitter:title" content="Shahzeb Faisal" />
+  <meta name="twitter:description" content="GCSE maybe. Linux maybe. Books maybe. Personal portfolio and link hub." />
+  <meta name="twitter:image" content="https://shahzebfaisal.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Shahzeb Faisal portfolio preview card" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shahzeb Faisal",
+    "url": "https://shahzebfaisal.com/",
+    "image": "https://shahzebfaisal.com/avatar.jpg",
+    "email": "mailto:shahzeb@shahzebfaisal.com",
+    "description": "Personal portfolio and link hub of Shahzeb Faisal.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lahore",
+      "addressCountry": "PK"
+    },
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Lahore Grammar School"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "International School of Lahore"
+      }
+    ],
+    "knowsAbout": ["Linux", "Debian", "CachyOS", "Literature", "GitHub", "Terminal"],
+    "sameAs": [
+      "https://github.com/HannistHK",
+      "https://www.linkedin.com/in/shahzeb-faisal-b011b13b9",
+      "https://instagram.com/shahzebfaysal",
+      "https://x.com/HannistHk"
+    ]
+  }
+  </script>
+
+  <!-- Performance Hints -->
+  <link rel="preload" as="image" href="../avatar.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="cats.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Line -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Compulsory Arch Boot Preloader -->
+  <div id="biometric-preloader" class="biometric-preloader" aria-hidden="true">
+    <div class="preloader-content">
+      <div class="terminal-text" id="preloader-text"></div>
+    </div>
+  </div>
+
+  <!-- Ambient Catppuccin Mocha Aurora Backdrop & Subtle Film Grain -->
+  <div class="blob-scene" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+  </div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="crt-overlay" id="page-crt-overlay" aria-hidden="true"></div>
+
+  <main class="page-container" id="top" role="main">
+
+    <p id="secret-hint" class="secret-hint" aria-hidden="true">
+      <span class="hint-desktop">Hint: Press ` or Ctrl+Alt+T</span>
+      <span class="hint-touch">Hint: Tap the avatar 5 times</span>
+    </p>
+
+    <!-- Profile -->
+    <section class="profile-card spotlight-card anim-ready" id="profile" data-section="profile" data-delay="0" aria-label="Profile">
+      <div class="avatar-wrapper magnetic-target anim-ready anim-avatar" id="avatar-wrapper" data-delay="80" role="button" tabindex="0" aria-label="Shahzeb Faisal — Tap 5 times to launch terminal">
+        <div class="avatar-halo" aria-hidden="true"></div>
+        <svg class="avatar-charge-meter" viewBox="0 0 124 124" aria-hidden="true">
+          <defs>
+            <linearGradient id="avatarChargeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop class="charge-stop-a" offset="0%" />
+              <stop class="charge-stop-b" offset="100%" />
+            </linearGradient>
+          </defs>
+          <circle class="avatar-charge-track" cx="62" cy="62" r="58" />
+          <circle class="avatar-charge-circle" cx="62" cy="62" r="58" />
+        </svg>
+        <picture>
+          <source srcset="../avatar.webp" type="image/webp" />
+          <source srcset="../avatar.avif" type="image/avif" />
+          <img
+            id="profile-avatar"
+            class="avatar-img"
+            src="../avatar.jpg"
+            alt="Shahzeb Faisal's profile picture"
+            loading="eager"
+            decoding="async"
+            width="112"
+            height="112"
+          />
+        </picture>
+        <div class="avatar-initials" id="avatar-initials" aria-hidden="true">S</div>
+      </div>
+
+      <div class="profile-identity anim-ready" data-delay="140">
+        <h1 class="profile-name glitch-effect" id="profile-name" data-text="Shahzeb Faisal"><span class="profile-name-text" id="profile-name-text">Shahzeb Faisal</span></h1>
+        <div class="cyber-glitch-lines" aria-hidden="true">
+          <span class="cyber-line cyber-line--1"></span>
+          <span class="cyber-line cyber-line--2"></span>
+          <span class="cyber-line cyber-line--3"></span>
+        </div>
+      </div>
+
+      <div class="bio-wrapper anim-ready" data-delay="220">
+        <div class="bio-content collapsed" id="bio-content">
+          <p class="profile-bio" id="profile-bio">GCSE maybe. Linux maybe. Books maybe.</p>
+        </div>
+        <button type="button" class="bio-toggle-btn magnetic-target" id="bio-toggle-btn" aria-label="Read more" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" class="bio-chevron" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="tech-grid-wrapper anim-ready" data-delay="260">
+        <div class="tech-header">
+          <span class="tech-header-title">Stack &amp; Interests</span>
+        </div>
+        <div class="tech-blobs" id="tech-grid" role="list" aria-label="Technologies and interests"></div>
+        <div class="tech-caption" id="tech-caption" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Academic Journey -->
+    <section class="section-block anim-reveal" id="journey" data-section="journey" aria-label="Academic milestones">
+      <div class="section-heading-row">
+        <span class="section-rule" aria-hidden="true"></span>
+        <h2 class="section-label">Journey</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="timeline-card spotlight-card" id="timeline-card">
+        <ol class="timeline-list" id="timeline-nodes">
+          <li class="timeline-row timeline-row--completed">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-info">
+              <div class="timeline-title-line">
+                <span class="timeline-stage">O-Levels</span>
+                <span class="timeline-code">LGS '26</span>
+              </div>
+              <span class="timeline-school">Lahore Grammar School</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-year">2024 – 2026</span>
+              <span class="timeline-state">Completed</span>
+            </div>
+          </li>
+          <li class="timeline-row timeline-row--current">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-info">
+              <div class="timeline-title-line">
+                <span class="timeline-stage">A-Levels</span>
+                <span class="timeline-code">ISL '28</span>
+              </div>
+              <span class="timeline-school">International School of Lahore</span>
+            </div>
+            <div class="timeline-meta">
+              <span class="timeline-year">2026 – 2028</span>
+              <span class="timeline-state">Pursuing</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Tiered Links -->
+    <nav class="section-block links-section anim-reveal" id="links" data-section="links" aria-label="Social and contact links">
+      <div class="section-heading-row">
+        <span class="section-rule" aria-hidden="true"></span>
+        <h2 class="section-label">Links</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="links-featured-grid" id="links-featured"></div>
+      <div class="links-social-grid" id="links-social"></div>
+    </nav>
+
+    <!-- Contact -->
+    <section class="section-block contact-section anim-reveal" id="contact" data-section="contact" aria-label="Contact form">
+      <div class="section-heading-row">
+        <span class="section-rule" aria-hidden="true"></span>
+        <h2 class="section-label">Contact</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="contact-card spotlight-card">
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xdaqvvda" method="POST" novalidate>
+
+          <div class="form-group">
+            <span class="field-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </span>
+            <input type="text" name="name" id="contact-name" class="form-input" placeholder=" " autocomplete="name" required aria-describedby="contact-name-error" />
+            <label for="contact-name" class="form-label">Your Name</label>
+            <span class="field-error" id="contact-name-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <span class="field-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <input type="email" name="email" id="contact-email" class="form-input" placeholder=" " autocomplete="email" required aria-describedby="contact-email-error" />
+            <label for="contact-email" class="form-label">Your Email</label>
+            <span class="field-error" id="contact-email-error" role="alert"></span>
+          </div>
+
+          <div class="form-group form-group--textarea">
+            <span class="field-icon field-icon--top" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </span>
+            <textarea name="message" id="contact-message" class="form-input" placeholder=" " rows="3" required aria-describedby="contact-message-error"></textarea>
+            <label for="contact-message" class="form-label">Your Message</label>
+            <span class="field-error" id="contact-message-error" role="alert"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="form-submit" id="contact-submit">
+              <span class="btn-label" id="submit-label">Send Message</span>
+              <svg class="btn-icon btn-icon-send" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              <svg class="btn-icon btn-icon-check" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path class="check-path" d="M20 6 9 17l-5-5" />
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="page-footer anim-reveal">
+      <p>Made with <span aria-label="love">♥</span> by Shahzeb <span class="footer-sep" aria-hidden="true">·</span> <span class="footer-mono">shahzebfaisal.com</span></p>
+    </footer>
+
+  </main>
+
+  <!-- Floating Frosted Pill Dock -->
+  <nav class="floating-dock" id="floating-dock" aria-label="Quick navigation">
+    <a href="#profile" class="dock-item magnetic-target is-active" data-nav="profile" aria-label="Profile" aria-current="true">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+        <circle cx="12" cy="7" r="4" />
+      </svg>
+      <span class="dock-label">Profile</span>
+    </a>
+    <a href="#journey" class="dock-item magnetic-target" data-nav="journey" aria-label="Journey">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+        <path d="M6 12v5c3 3 9 3 12 0v-5" />
+      </svg>
+      <span class="dock-label">Journey</span>
+    </a>
+    <a href="#links" class="dock-item magnetic-target" data-nav="links" aria-label="Links">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+      </svg>
+      <span class="dock-label">Links</span>
+    </a>
+    <a href="#contact" class="dock-item magnetic-target" data-nav="contact" aria-label="Contact">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect width="20" height="16" x="2" y="4" rx="2" />
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+      </svg>
+      <span class="dock-label">Contact</span>
+    </a>
+    <span class="dock-divider" aria-hidden="true"></span>
+    <button type="button" class="dock-item dock-terminal-btn magnetic-target" id="dock-terminal-btn" aria-label="Open interactive terminal" title="Open terminal (` or Ctrl+Alt+T)">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="4 17 10 11 4 5" />
+        <line x1="12" y1="19" x2="20" y2="19" />
+      </svg>
+      <span class="dock-label">Term</span>
+    </button>
+  </nav>
+
+  <!-- Interactive Terminal Modal -->
+  <div class="mac-terminal-overlay" id="mac-terminal" role="dialog" aria-modal="true" aria-labelledby="mac-title-label" aria-hidden="true">
+    <div class="mac-window" id="mac-window">
+      <canvas id="terminal-matrix-canvas" class="terminal-matrix-canvas" aria-hidden="true"></canvas>
+      <div class="mac-scanlines" aria-hidden="true"></div>
+
+      <div class="mac-titlebar">
+        <div class="mac-buttons">
+          <button type="button" class="mac-btn close" id="mac-close" aria-label="Close terminal"></button>
+          <button type="button" class="mac-btn minimize" id="mac-minimize" aria-label="Minimize terminal"></button>
+          <button type="button" class="mac-btn maximize" id="mac-maximize" aria-label="Toggle maximize terminal"></button>
+        </div>
+        <div class="mac-title" id="mac-title-label">shahzeb@portfolio ~ -zsh</div>
+      </div>
+
+      <div class="mac-body" id="mac-body">
+        <div class="mac-output" id="mac-output"></div>
+        <form class="mac-input-line" id="mac-form" autocomplete="off">
+          <label for="mac-input" class="sr-only">Terminal command input</label>
+          <span class="mac-prompt" id="mac-prompt-text">guest@shahzeb ~ %</span>
+          <input type="text" id="mac-input" class="mac-input" autocomplete="off" autocapitalize="off" spellcheck="false" />
+        </form>
+      </div>
+
+      <div class="mac-statusbar" aria-hidden="true">
+        <div class="status-left">
+          <span class="status-pill status-mode" id="term-status-mode">NORMAL</span>
+          <span class="status-item">zsh</span>
+          <span class="status-item" id="term-status-user">guest</span>
+        </div>
+        <div class="status-right">
+          <span class="status-item">mocha</span>
+          <span class="status-item">UTF-8</span>
+          <span class="status-item">LF</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimized Terminal Restore Pill -->
+  <button type="button" class="term-restore-pill" id="term-restore-pill" hidden aria-label="Restore minimized terminal">
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="4 17 10 11 4 5" />
+      <line x1="12" y1="19" x2="20" y2="19" />
+    </svg>
+    <span>zsh — restore</span>
+  </button>
+
+  <!-- Accessible Frosted Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <span class="toast-icon" id="toast-icon" aria-hidden="true"></span>
+    <span class="toast-message" id="toast-message"></span>
+    <span class="toast-progress" id="toast-progress" aria-hidden="true"></span>
+  </div>
+
+  <script src="app.js" defer></script>
+  <script src="cats.js" defer></script>
+</body>
+</html>

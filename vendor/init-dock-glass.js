@@ -13,18 +13,18 @@ function initDockGlass() {
   pill.setAttribute('aria-hidden', 'true');
   pill.style.position = 'absolute';
   pill.style.pointerEvents = 'none';
-  pill.style.top = '-7px';
+  pill.style.top = '3px';
   pill.style.left = '0px';
-  pill.style.height = '52px';
-  pill.style.borderRadius = '26px';
+  pill.style.height = '38px';
+  pill.style.borderRadius = '19px';
   dock.insertBefore(pill, dock.firstChild);
 
   let glass = null;
   try {
     glass = createGlass(pill, {
       width: 80,
-      height: 52,
-      radius: 26,
+      height: 38,
+      radius: 19,
       depth: 1.4,
       blur: 0.1,
       dispersion: 0.5,
@@ -43,7 +43,7 @@ function initDockGlass() {
     const dockRect = dock.getBoundingClientRect();
     const r = el.getBoundingClientRect();
     return {
-      left: r.left - dockRect.left,
+      left: r.left - dockRect.left - dock.clientLeft,
       width: r.width
     };
   }
@@ -64,23 +64,26 @@ function initDockGlass() {
   let lastTs = 0;
 
   function applyGeometry(stretch) {
-    const s = Math.max(0, Math.min(44, stretch));
+    const s = Math.max(0, Math.min(36, stretch));
+    const baseH = 38;
     const width = w + s;
-    const height = 52 - Math.min(6, s * 0.2);
+    const height = baseH - Math.min(4, s * 0.14);
+    const radius = height / 2;
     const depth = 1.4 + s * 0.04;
     const pillX = x - s * 0.5;
-    const top = -7 + Math.min(3, s * 0.1);
+    const top = (dock.clientHeight - height) / 2;
 
     pill.style.left = pillX.toFixed(2) + 'px';
     pill.style.top = top.toFixed(2) + 'px';
     pill.style.width = width.toFixed(2) + 'px';
     pill.style.height = height.toFixed(2) + 'px';
+    pill.style.borderRadius = radius.toFixed(2) + 'px';
 
     if (glass) {
       glass.update({
         width,
         height,
-        radius: 26,
+        radius,
         depth,
         blur: 0.1
       });

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Secret Caty Portfolio (/cats) — Hanging & Perched Pixel Cats Engine
+   Secret Caty Portfolio (/cats): Hanging & Perched Pixel Cats Engine
    Crisp integer-grid SVG pixel art in Catppuccin Mocha palettes
    ========================================================================== */
 
@@ -504,16 +504,7 @@
       addPerch(profileCard, createAnimatedCat({ type: 'hang', coat: 'lavender', px: 2.5, swing: 'cat-swing', className: 'cat-perch cat-hang--profile-bl', meow: 'wheee!' }).el);
     }
 
-    // 3. Name heading peeking cat
-    var identity = document.querySelector('.profile-identity');
-    if (identity) {
-      identity.appendChild(createAnimatedCat({
-        type: 'peek', coat: 'peach', px: 2.0,
-        className: 'cat-perch cat-hang--name', meow: 'boop!'
-      }).el);
-    }
-
-    // 4. Journey Timeline card (sleeping loaf + hanging sky cat!)
+    // 3. Journey Timeline card (sleeping loaf + hanging sky cat!)
     var journeyCard = document.getElementById('timeline-card');
     if (journeyCard) {
       addPerch(journeyCard, createAnimatedCat({ type: 'loaf', coat: 'peach', px: 2.7, zzz: true, className: 'cat-perch cat-perch--timeline', meow: 'zzZ... meow' }).el);
@@ -612,7 +603,7 @@
     var cat = createAnimatedCat({
       type: 'walk', coat: 'calico', px: 2.3, interval: 170,
       className: 'neko-cat',
-      label: 'Cursor companion pixel cat — click to pet!',
+      label: 'Cursor companion pixel cat, click to pet!',
       meow: 'found u!'
     });
     nekoEl = cat.el;

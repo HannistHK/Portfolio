@@ -303,10 +303,16 @@
     }
 
     var io = new IntersectionObserver(function (entries) {
+      var batchIdx = 0;
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
+          var target = entry.target;
+          var delay = batchIdx * 130;
+          batchIdx++;
+          io.unobserve(target);
+          setTimeout(function () {
+            target.classList.add('is-visible');
+          }, delay);
         }
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
@@ -1250,10 +1256,14 @@
      ------------------------------------------------------------------------ */
 
   function triggerProfileEntrance() {
+    var maxDelay = 0;
     document.querySelectorAll('.anim-ready').forEach(function (el) {
       var delay = parseInt(el.dataset.delay, 10) || 0;
+      if (delay > maxDelay) maxDelay = delay;
       setTimeout(function () { el.classList.add('anim-in'); }, delay);
     });
+    // Start Journey / Links / Contact / Footer reveals strictly AFTER the main profile card
+    setTimeout(initScrollReveals, REDUCED_MOTION ? 0 : Math.max(300, maxDelay + 100));
   }
 
   function loadPortfolioData() {
@@ -1273,7 +1283,6 @@
     initBioToggle();
     initContactForm();
     initScrollProgress();
-    initScrollReveals();
     initDockTracking();
 
     document.querySelectorAll('.spotlight-card').forEach(registerSpotlight);

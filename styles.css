@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Shahzeb Faisal Portfolio — Permanent Catppuccin Mocha Design System
+   Shahzeb Faisal Portfolio: Permanent Catppuccin Mocha Design System
    ========================================================================== */
 
 :root {
@@ -1614,17 +1614,17 @@ textarea.form-input {
 /* Sliding Vaso Liquid-Glass Active Pill */
 .dock-vaso-pill {
   position: absolute;
-  top: -7px;
+  top: 3px;
   left: 0;
-  height: 52px;
-  border-radius: 26px;
+  height: 38px;
+  border-radius: 19px;
   pointer-events: none;
   z-index: 1;
   background: rgba(205, 214, 244, 0.08);
 }
 
 .dock-vaso-pill > [data-vaso] {
-  border-radius: 26px;
+  border-radius: inherit;
 }
 
 /* Keep the active dock bar backdrop clean so Vaso owns the pill refraction */

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Secret Caty Portfolio (/cats) — Hanging & Clinging Pixelated Cats
+   Secret Caty Portfolio (/cats): Hanging & Clinging Pixelated Cats
    ========================================================================== */
 
 .pixel-cat-svg {
@@ -107,13 +107,6 @@
 .cat-hang--profile-bl {
   bottom: -33px;
   left: 28px;
-}
-
-/* --- Name Heading Cat --- */
-.cat-hang--name {
-  top: -20px;
-  right: 2px;
-  z-index: 14;
 }
 
 /* --- Journey Timeline Card Cats --- */

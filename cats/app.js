@@ -321,6 +321,7 @@
     if (!dockItems.length || !sections.length || typeof IntersectionObserver !== 'function') return;
 
     function setActive(id) {
+      if (window.sfDockLockUntil && performance.now() < window.sfDockLockUntil) return;
       dockItems.forEach(function (item) {
         var active = item.dataset.nav === id;
         item.classList.toggle('is-active', active);
